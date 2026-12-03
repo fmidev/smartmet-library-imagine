@@ -4,7 +4,7 @@
 %define DEVELNAME %{SPECNAME}-devel
 Summary: imagine library
 Name: %{SPECNAME}
-Version: 26.11.30
+Version: 26.12.3
 Release: 1%{?dist}.fmi
 License: MIT
 Group: Development/Libraries
@@ -30,15 +30,15 @@ BuildRequires: %{smartmet_boost}-devel
 BuildRequires: freetype-devel
 BuildRequires: libjpeg-devel
 BuildRequires: libpng-devel
-BuildRequires: smartmet-library-macgyver-devel >= 26.10.16
-BuildRequires: smartmet-library-newbase-devel >= 26.10.16
+BuildRequires: smartmet-library-macgyver-devel >= 26.12.3
+BuildRequires: smartmet-library-newbase-devel >= 26.12.3
 BuildRequires: zlib-devel
 BuildRequires: cairomm-devel
 BuildRequires: gdal312-devel
-BuildRequires: smartmet-library-gis-devel >= 26.10.16
+BuildRequires: smartmet-library-gis-devel >= 26.12.3
 BuildRequires: %{smartmet_fmt_devel}
-Requires: smartmet-library-macgyver >= 26.10.17
-Requires: smartmet-library-newbase >= 26.10.17
+Requires: smartmet-library-macgyver >= 26.12.3
+Requires: smartmet-library-newbase >= 26.12.3
 Requires: %{smartmet_boost}-filesystem
 Requires: %{smartmet_boost}-regex
 Requires: %{smartmet_boost}-thread
@@ -51,16 +51,16 @@ Requires: zlib
 #TestRequires: make
 #TestRequires: gcc-c++
 #TestRequires: smartmet-library-regression
-#TestRequires: smartmet-library-macgyver-devel >= 26.10.16
-#TestRequires: smartmet-library-macgyver
-#TestRequires: smartmet-library-newbase-devel >= 26.10.16
+#TestRequires: smartmet-library-macgyver-devel >= 26.12.3
+#TestRequires: smartmet-library-macgyver >= 26.12.3
+#TestRequires: smartmet-library-newbase-devel >= 26.12.3
 #TestRequires: %{smartmet_boost}-devel
 #TestRequires: freetype-devel
 #TestRequires: libjpeg
 #TestRequires: libpng
 #TestRequires: zlib
 #TestRequires: bzip2-libs
-#TestRequires: smartmet-library-gis-devel >= 26.10.16
+#TestRequires: smartmet-library-gis-devel >= 26.12.3
 Provides: %{LIBNAME}
 Obsoletes: libsmartmet-imagine < 17.1.4
 Obsoletes: libsmartmet-imagine-debuginfo < 17.1.4
@@ -94,7 +94,7 @@ Summary: FMI %{DIRNAME} development files
 Provides: %{DEVELNAME}
 Obsoletes: libsmartmet-imagine-devel < 17.1.4
 Requires: %{SPECNAME} = %{version}-%{release}
-Requires: smartmet-library-newbase-devel
+Requires: smartmet-library-newbase-devel >= 26.12.3
 
 %description -n %{DEVELNAME}
 FMI %{DIRNAME} development files
@@ -104,6 +104,9 @@ FMI %{DIRNAME} development files
 %{_includedir}/smartmet/%{DIRNAME}/*.h
 
 %changelog
+* Thu Dec 3 2026 Mika Heiskanen <mika.heiskanen@fmi.fi> - 26.12.3-1.fmi
+- Repackaged due to the ABI change of the date library in macgyver
+
 * Mon Nov 30 2026 Mika Heiskanen <mika.heiskanen@fmi.fi> - 26.11.30-1.fmi
 - GDAL error messages are now included in the exceptions thrown when a GDAL call fails
 
