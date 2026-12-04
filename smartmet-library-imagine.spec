@@ -95,6 +95,8 @@ Provides: %{DEVELNAME}
 Obsoletes: libsmartmet-imagine-devel < 17.1.4
 Requires: %{SPECNAME} = %{version}-%{release}
 Requires: smartmet-library-newbase-devel >= 26.12.3
+Requires: smartmet-library-macgyver-devel
+Requires: gdal312-devel
 
 %description -n %{DEVELNAME}
 FMI %{DIRNAME} development files
