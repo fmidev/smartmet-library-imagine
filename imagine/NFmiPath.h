@@ -60,7 +60,6 @@ class NFmiPath
     : public NFmiDrawable
 {
  public:
-  ~NFmiPath() override = default;
   NFmiPath() : itsInsideOut(false) {}
   NFmiPath(NFmiPathData thePathData, bool theInsideOut = false)
       : itsInsideOut(theInsideOut), itsElements(std::move(thePathData))

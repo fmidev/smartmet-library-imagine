@@ -25,7 +25,6 @@ class NFmiEsriNull : public NFmiEsriElement
  public:
   // Constructors, destructors
 
-  ~NFmiEsriNull() override = default;
   NFmiEsriNull(const NFmiEsriNull& theNull) = default;
   NFmiEsriNull(int theNumber = 0) : NFmiEsriElement(kFmiEsriNull, theNumber) {}
   // Copying

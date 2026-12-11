@@ -32,7 +32,6 @@ class NFmiEsriPolyLine : public NFmiEsriElement
  public:
   // Constructors, destructors
 
-  ~NFmiEsriPolyLine() override = default;
   NFmiEsriPolyLine(const NFmiEsriPolyLine& theLine);
 
   NFmiEsriPolyLine(int theNumber = 0, NFmiEsriElementType theType = kFmiEsriPolyLine)

@@ -35,7 +35,6 @@ class NFmiEdgeTree
   NFmiEdgeTree() = default;
   // Destructors
 
-  ~NFmiEdgeTree() override = default;
   // Adding a single edge
 
   void Add(const NFmiEdge& theEdge);

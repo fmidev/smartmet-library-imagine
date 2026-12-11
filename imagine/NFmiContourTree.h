@@ -167,7 +167,6 @@ class NFmiContourTree : public NFmiEdgeTree
 
   /// Destructor
 
-  ~NFmiContourTree() override = default;
   /// Constructor.
 
   /*!

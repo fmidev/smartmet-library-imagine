@@ -38,6 +38,10 @@ class NFmiDrawable
 {
  public:
   virtual ~NFmiDrawable() = default;
+  NFmiDrawable(const NFmiDrawable&) = default;
+  NFmiDrawable& operator=(const NFmiDrawable&) = default;
+  NFmiDrawable(NFmiDrawable&&) = default;
+  NFmiDrawable& operator=(NFmiDrawable&&) = default;
   //! Constructor
   /*!
    * In the future this might take as input a CSS style sheet,

@@ -34,7 +34,6 @@ class NFmiEsriMultiPointM : public NFmiEsriMultiPoint
  public:
   // Constructors, destructors
 
-  ~NFmiEsriMultiPointM() override = default;
   NFmiEsriMultiPointM(const NFmiEsriMultiPointM& thePoints);
 
   NFmiEsriMultiPointM(int theNumber = 0, NFmiEsriElementType theType = kFmiEsriMultiPointM)

@@ -66,8 +66,6 @@ class NFmiFillMap : public NFmiDrawable
   {
   }
 
-  ~NFmiFillMap() override = default;
-
   // Data access
 
   const NFmiFillMapData& MapData() const { return itsData; }
